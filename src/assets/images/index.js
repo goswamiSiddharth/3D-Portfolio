@@ -4,7 +4,8 @@ import shopify from './shopify.png'
 import starbucks from './starbucks.png'
 import tesla from './tesla.png'
 import logo from './logo.svg'
-import NCR from './NCR.jpeg'
+// import NCR from './NCR.jpeg'
+import Tricon from './tricon_logo.png'
 
 
 export {
@@ -14,5 +15,6 @@ export {
     starbucks,
     tesla,
     logo,
-    NCR
+    // NCR,
+    Tricon
 }

@@ -55,6 +55,19 @@ const Projects = () => {
                   alt='arrow'
                   className='w-4 h-4 object-contain'
                 />
+                {/* <Link
+                  to={project.githubLink}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='font-semibold text-black-600'
+                >
+                  Github Link
+                </Link>
+                <img
+                  src={arrow}
+                  alt='arrow'
+                  className='w-4 h-4 object-contain'
+                /> */}
               </div>
             </div>
           </div>

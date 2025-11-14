@@ -1,4 +1,4 @@
-import { NCR } from "../assets/images";
+import { Tricon } from "../assets/images";
 import {
   car,
   contact,
@@ -29,7 +29,8 @@ import {
   springboot,
   java,
   todo,
-  unsplash
+  unsplash,
+  whatsapp
 } from "../assets/icons";
 
 export const skills = [
@@ -119,16 +120,19 @@ export const skills = [
 
 export const experiences = [
   {
-    title: "Railway Communication Systems Intern",
-    company_name: "North Central Railway",
-    icon: NCR,
+    title: "Associate Software Engineer ",
+    company_name: "Tricon Infotech Pvt Ltd",
+    icon: Tricon,
     iconBg: "#accbe1",
-    date: "Jun 2023 - Jul 2023",
+    date: "Aug 2024 - Jun 2025",
     points: [
-      "Assisting in the maintenance and troubleshooting of communication systems used in railway operations, such as radio communication, signaling systems, and control systems.",
-      "Participating in the installation and testing of electronic equipment used for train control and management, including sensors, actuators, and communication devices.",
-      "Engaging in on-the-job training sessions and workshops to enhance technical skills and knowledge of railway communication systems, safety protocols, and industry standards.",
-      "Communicating effectively with team members and stakeholders to coordinate project activities, report progress, and address any challenges encountered during the internship.",
+      "Assisting in the development, maintenance, and optimization of web applications, ensuring clean, efficient, and scalable code across the stack.",
+      "Participating in the design, implementation, and testing of backend services using technologies like Java, Spring Boot, and RESTful APIs to support real-world application features.",
+      "Contributing to the setup, configuration, and deployment of applications using tools such as Git, Docker, and CI/CD pipelines to streamline the development workflow.",
+      "Troubleshooting and resolving software bugs, performance issues, and integration challenges, improving overall system reliability and user experience.",
+      "Engaging in technical learning sessions and hands-on practice to strengthen skills in Java, Go, JavaScript, databases, and cloud technologies, while staying aligned with industry best practices.",
+      "Assisting in the implementation of secure authentication and authorization mechanisms (JWT/OAuth2), ensuring data protection and safe user access.",
+      "Working closely with mentors and senior engineers to understand SDLC processes, adopt coding standards, and continuously improve technical and problem-solving capabilities."
     ],
   },
   //   {
@@ -201,11 +205,20 @@ export const projects = [
   },
   {
     iconUrl: todo,
-    theme: "btn-back-green",
+    theme: "btn-back-blue",
     name: "TODO LIST ",
     description:
       "Elevating the classic todo list to new heights, this project merges the power of Next.js, Tailwind CSS, and drag-and-drop functionality to create a seamless and intuitive task management experience. Seamlessly crafted with a modern tech stack, this todo list application allows users to effortlessly add, delete, and mark tasks as complete, all while enjoying the fluidity of drag-and-drop interaction to prioritize their tasks.",
     link: "https://github.com/goswamiSiddharth/TODO-LIST",
+    // githubLink: "https://github.com/goswamiSiddharth"
+  },
+  {
+    iconUrl: whatsapp,
+    theme: "btn-back-green",
+    name: "WhatsApp Clone ",
+    description:
+      "Recreating the essence of real-time messaging, this WhatsApp Clone combines React.js, Node.js, Express, and MongoDB to deliver seamless chatting, instant updates, and a clean, modern interface. Designed with a focus on responsiveness and fluid user interactions, the app enables users to exchange messages effortlessly while experiencing the familiar feel of a real chat platform.",
+    link: "https://github.com/goswamiSiddharth/whatsapp-clone",
   },
   // {
   //   iconUrl: car,

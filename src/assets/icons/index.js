@@ -32,6 +32,7 @@ import java from './java.png'
 import youtube from './youtube.svg'
 import todo from './todo.svg'
 import unsplash from './unsplash.svg'
+import whatsapp from './whatsapp.svg'
 
 export {
     css,
@@ -67,5 +68,6 @@ export {
     springboot,
     java,
     youtube,
-    unsplash
+    unsplash,
+    whatsapp
 }

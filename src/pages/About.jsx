@@ -53,8 +53,7 @@ const About = () => {
         <h3 className="subhead-text">Work Experience.</h3>
         <div className="mt-5 flex flex-col gap-3 text-slate-500">
           <p>
-            I interned at North Central Railway, gaining hands-on experience in
-            railway communication systems. 
+            As a Software Engineer, I’ve worked across the full development lifecycle—designing, building, testing, and deploying real-world applications. 
           </p>
         </div>
 

@@ -201,7 +201,7 @@ export const projects = [
     name: "Youtube Clone",
     description:
       "Implemented a YouTube clone using React.js, Material-UI, JavaScript, and RapidAPIs, showcasing proficiency in frontend development and API integration. Developed an intuitive user interface resembling YouTube's design, featuring key functionalities such as video playback, search, and recommendations. Leveraged Material-UI components for a responsive and visually appealing layout. Integrated RapidAPIs to fetch and display real-time video data, demonstrating competency in RESTful API usage and data manipulation. This project exemplifies strong skills in frontend development, UI design, and API integration within a modern web development stack.",
-    link: "https://github.com/goswamiSiddharth/YoutubeClone",
+    link: "https://thriving-cupcake-ecee57.netlify.app/",
   },
   {
     iconUrl: todo,
@@ -209,7 +209,7 @@ export const projects = [
     name: "TODO LIST ",
     description:
       "Elevating the classic todo list to new heights, this project merges the power of Next.js, Tailwind CSS, and drag-and-drop functionality to create a seamless and intuitive task management experience. Seamlessly crafted with a modern tech stack, this todo list application allows users to effortlessly add, delete, and mark tasks as complete, all while enjoying the fluidity of drag-and-drop interaction to prioritize their tasks.",
-    link: "https://github.com/goswamiSiddharth/TODO-LIST",
+    link: "https://beautiful-my-todolist-a99785.netlify.app/",
     // githubLink: "https://github.com/goswamiSiddharth"
   },
   {
@@ -235,7 +235,7 @@ export const projects = [
     description:
       "Crafted with React.js and Unsplash API, my Unsplash search bar offers users seamless access to an extensive library of high-quality images. With its intuitive design and real-time updates, users can effortlessly explore, discover, and access stunning visuals for any project or inspiration. This dynamic search experience provides a frictionless gateway to an endless array of creative possibilities.",
 
-    link: "https://github.com/goswamiSiddharth/unsplashImageSearchBar",
+    link: "https://unsplash-searchbar.netlify.app/",
   },
   // {
   //   iconUrl: estate,
